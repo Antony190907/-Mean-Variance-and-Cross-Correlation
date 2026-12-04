@@ -36,12 +36,12 @@ endfunction;
 a=0;
 b=1;
 
-EX=intg(a,b,f);//Mean value of X 
+EX=intg(a,b,f);
 function Y=c(y);
-z=4*(1-y)^3;//Marginal Probability Density Function 
+z=4*(1-y)^3;
 Y=y*z;
 endfunction;
-EY=intg(a,b,c);//Mean value of Y 
+EY=intg(a,b,c);
 disp("i)Mean of X =",EX); 
 disp(" Mean of Y =",EY);
 
@@ -49,21 +49,22 @@ disp(" Mean of Y =",EY);
 
 //Variance
 function X=g(x);
-z=4*(1-x)^3;//Marginal Probability Density Function 
+z=4*(1-x)^3;
 X=x^2*z;
 endfunction; 
 a=0;
 b=1;
 EX2=intg(a,b,g); 
 function Y=h(y);
-z=4*(1-y)^3;//Marginal Probability Density Function 
+z=4*(1-y)^3;
 Y=y^2*z;
 endfunction;
 EY2=intg(a,b,h);
-vX2=EX2-(EX)^2;//Variance of X 
-vY2=EY2-(EY)^2;//Variance of Y 
+vX2=EX2-(EX)^2;
+vY2=EY2-(EY)^2;
 disp("ii)Variance of X",vX2); 
 disp(" Variance of Y",vY2);
+
 //Cross Correlation
 
 x= input("type in the reference sequence="); 
