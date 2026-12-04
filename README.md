@@ -1,14 +1,15 @@
 # -Mean-Variance-and-Cross-CorrelationEXPT.NO.5	SIMULATION OF MEAN AND VARIANCE USING SCILAB
-#AIM:
+# AIM:
 To write a program for mean, variance and cross correlation in SCILAB and verify the output.
 
-3EQUIPMENTS Needed
+# EQUIPMENTS Needed
 
 ●	Computer with i3 Processor
+
 ●	SCI LAB
 
 
-#Algorithm
+# Algorithm
 1.	Define	the	Function:	Specify the	function	you	want	to	simulate.	For	example, f(x)=sin⁡(x)f(x) = \sin(x)f(x)=sin(x) or any other function.
 2.	Generate Sample Points: Decide on the range and the number of sample points. Generate these sample points within the desired range.
 3.	Evaluate the Function: Compute the function values at each of these sample points.
@@ -23,7 +24,7 @@ To write a program for mean, variance and cross correlation in SCILAB and verify
 ●	Verify the generated results
 
 
-#PROGRAM:
+# PROGRAM:
 ```
 clear;
 clc; 
@@ -74,7 +75,7 @@ plot2d3('gnn',r);
 ```
 
 
-#OUTPUT
+# OUTPUT
 
  
 <img width="408" height="313" alt="output mean,var" src="https://github.com/user-attachments/assets/d587350d-b757-4886-849a-241b66dcfdcf" />
@@ -88,5 +89,5 @@ plot2d3('gnn',r);
 
 
 
-RESULT:
+# RESULT:
 Thus the mean , variance and cross correlation are executed in Scilab and output is verified. 
