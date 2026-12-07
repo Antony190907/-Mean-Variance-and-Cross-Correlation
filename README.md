@@ -75,6 +75,23 @@ n2=max(size(x))-1;
 r=corr(x,y,n1);
 plot2d3('gnn',r);
 ```
+# CALCULATION
+
+<img width="2736" height="2943" alt="IMG_20261207_155558_edit_568192165461737 jpg" src="https://github.com/user-attachments/assets/753218b8-d56f-4b02-a41d-794af29f7a87" />
+
+<img width="2143" height="3543" alt="IMG_20261207_155627_edit_568209581609130 jpg" src="https://github.com/user-attachments/assets/45dc7678-e1d2-4932-88d2-e55f0a260d08" />
+
+<img width="2072" height="3503" alt="IMG_20261207_155637_edit_568226861939336 jpg" src="https://github.com/user-attachments/assets/e640e519-9df4-45e3-b2b4-86ee8facf708" />
+
+<img width="1885" height="3577" alt="IMG_20261207_155648_edit_568237530729959 jpg" src="https://github.com/user-attachments/assets/de955598-953f-43a0-8cf5-c807c775b230" />
+
+<img width="1890" height="3428" alt="IMG_20261207_155656_edit_568249544754437 jpg" src="https://github.com/user-attachments/assets/775930bc-1f43-4d9f-829c-fc0cef2fba1b" />
+
+
+
+<img width="1997" height="3305" alt="IMG_20261207_155915_edit_568321327218488 jpg" src="https://github.com/user-attachments/assets/6e4bcd78-c907-4dd7-bf7d-b519d86dd0e6" />
+
+
 
 
 # OUTPUT
